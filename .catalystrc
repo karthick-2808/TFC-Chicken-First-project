@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "27583000000011082",
+      "name": "tfcchicken",
+      "domain": {
+        "id": "50036671866",
+        "name": "tfcchicken-60060698214.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60060698214",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}
